@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root { --navy:#0B1F3A; --navy2:#14305A; --green:#10B981; --muted:#64748B; }
+html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
+.stApp { background:#F5F7FB; color:#172B4D; }
+[data-testid="stHeader"] { background:rgba(245,247,251,.9); }
+[data-testid="stSidebar"] { background:#0B1F3A; }
+[data-testid="stSidebar"] * { color:#E8EEF7 !important; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p { color:#CBD5E1 !important; }
+.block-container { padding-top:2rem; padding-bottom:3rem; max-width:1440px; }
+h1,h2,h3 { font-family:'Manrope',sans-serif; color:#0B1F3A; }
+.page-heading { margin:0 0 1.5rem; }
+.page-heading .eyebrow { color:#059669; font-size:.76rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+.page-heading h1 { font-size:2.15rem; font-weight:800; margin:.25rem 0; }
+.page-heading p,.muted { color:#64748B; }
+.hero { background:linear-gradient(120deg,#0B1F3A,#1C4774); padding:2.3rem 2.5rem; border-radius:22px; color:white; margin-bottom:1.4rem; }
+.hero h1 { color:white; font-size:2.4rem; margin:.2rem 0 .5rem; }
+.hero p { color:#D7E4F3; max-width:700px; }
+.eyebrow-light { color:#6EE7B7; font-weight:800; letter-spacing:.13em; font-size:.75rem; }
+.property-card { background:white; border:1px solid #E5EAF2; border-radius:16px; padding:1.15rem; margin:.25rem 0 .6rem; box-shadow:0 5px 18px rgba(15,35,65,.04); min-height:190px; }
+.property-top { display:flex; justify-content:space-between; color:#64748B; font-size:.75rem; font-weight:700; text-transform:uppercase; }
+.property-card h3 { font-size:1.15rem; margin:.8rem 0 .1rem; }
+.property-price { font-family:'Manrope'; font-size:1.55rem; font-weight:800; color:#047857; margin:.7rem 0 .2rem; }
+.property-meta { border-top:1px solid #EEF2F7; padding-top:.7rem; color:#64748B; font-size:.8rem; }
+[data-testid="stMetric"] { background:white; border:1px solid #E5EAF2; padding:1rem 1.1rem; border-radius:15px; box-shadow:0 4px 14px rgba(15,35,65,.03); }
+[data-testid="stMetricLabel"] { color:#64748B; }
+.stButton>button { border-radius:10px; font-weight:700; border:1px solid #D9E2EE; }
+.stButton>button[kind="primary"] { background:#0B1F3A; border-color:#0B1F3A; }
+.stTabs [data-baseweb="tab-list"] { gap:1rem; }
+hr { border-color:#E5EAF2; }
